@@ -1,0 +1,150 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #213547;
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f5f7fa;
+  color: #000;
+}
+
+/* 🔥 NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #1a73e8;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-btn {
+  background: #fff;
+  color: #1a73e8 !important;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+/* 🔥 HOME */
+.home-section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* 🔥 SERVICES */
+.services-section {
+  padding: 40px 20px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* 🔥 BOOKING */
+.booking-section {
+  padding: 40px 20px;
+}
+
+.booking-form {
+  max-width: 420px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* 🔥 INPUT FIX (MAIN ISSUE SOLVED HERE) */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #fff !important;
+  color: #000 !important;
+  box-sizing: border-box;
+}
+
+/* Placeholder visible */
+::placeholder {
+  color: #777;
+  opacity: 1;
+}
+
+/* Autofill fix (Android Chrome) */
+input:-webkit-autofill {
+  -webkit-text-fill-color: #000 !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Button */
+button {
+  padding: 12px;
+  font-size: 16px;
+  background: #1a73e8;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* 🔥 DARK MODE SAFETY */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #f5f7fa;
+    color: #000;
+  }
+
+  input,
+  select,
+  textarea {
+    background-color: #fff !important;
+    color: #000 !important;
+  }
+}
